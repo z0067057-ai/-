@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>四国グルメ案内 | ご当地グルメ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">四国グルメ案内</div>
+    <button class="menu-button" aria-label="メニューを開く">☰</button>
+    <nav class="nav">
+      <a href="#home">ホーム</a>
+      <a href="#features">特集</a>
+      <a href="#ehime">愛媛</a>
+      <a href="#tokushima">徳島</a>
+      <a href="#kagawa">香川</a>
+      <a href="#kochi">高知</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-slider" aria-hidden="true">
+        <div class="slide slide1"></div>
+        <div class="slide slide2"></div>
+        <div class="slide slide3"></div>
+        <div class="slide slide4"></div>
+      </div>
+      <div class="hero-content">
+        <p class="label">Local food magazine</p>
+        <h1>四国のグルメは<br>ここで見つかる</h1>
+        <p>愛媛・徳島・香川・高知のご当地グルメを、旅するように楽しく紹介します。</p>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div class="icon">🍔</div>
+      <h2>四国4県の味をチェック</h2>
+      <p>海の幸、山の幸、郷土料理、B級グルメまで。気になる地域を選んで、食の魅力を探してみましょう。</p>
+    </section>
+
+    <section class="pref-grid">
+      <article class="pref-card" id="ehime">
+        <div class="pref-image ehime"></div>
+        <div class="pref-body">
+          <h3>愛媛</h3>
+          <p>鯛めし、柑橘、じゃこ天など、瀬戸内の恵みを味わえるエリアです。</p>
+          <a href="#" class="btn">詳細へ</a>
+        </div>
+      </article>
+      <article class="pref-card" id="tokushima">
+        <div class="pref-image tokushima"></div>
+        <div class="pref-body">
+          <h3>徳島</h3>
+          <p>徳島ラーメン、鳴ちゅるうどん、フィッシュカツなど個性派グルメが豊富です。</p>
+          <a href="#" class="btn">詳細へ</a>
+        </div>
+      </article>
+      <article class="pref-card" id="kagawa">
+        <div class="pref-image kagawa"></div>
+        <div class="pref-body">
+          <h3>香川</h3>
+          <p>讃岐うどんを中心に、瀬戸内の魚介や骨付鳥も楽しめます。</p>
+          <a href="#" class="btn">詳細へ</a>
+        </div>
+      </article>
+      <article class="pref-card" id="kochi">
+        <div class="pref-image kochi"></div>
+        <div class="pref-body">
+          <h3>高知</h3>
+          <p>カツオのたたき、皿鉢料理、清流の幸など豪快な食文化が魅力です。</p>
+          <a href="#" class="btn">詳細へ</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="message">
+      <h2>あなたの「知りたい」を配信します</h2>
+      <p>瀬戸内海に浮かぶ四国。うどんの香川県、阿波踊りの徳島県、みかんと海の幸の愛媛県、清流とカツオの高知県。自然や歴史も楽しみながら、ご当地グルメを見つけましょう。</p>
+    </section>
+
+    <section class="features" id="features">
+      <p class="label">Feature</p>
+      <h2>特集</h2>
+      <p class="section-text">四国のご当地グルメ特集をお届けします。</p>
+      <div class="feature-list">
+        <article class="feature-card">
+          <div class="feature-image f1"></div>
+          <h3>四国隠れ家レストラン特集</h3>
+          <p>旅先で立ち寄りたい、雰囲気の良いレストランをピックアップ。</p>
+          <a href="#" class="text-link">特集の詳細へ</a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-image f2"></div>
+          <h3>徳島B級グルメ特集</h3>
+          <p>地元で愛される味を中心に、気軽に楽しめる名物を紹介します。</p>
+          <a href="#" class="text-link">特集の詳細へ</a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-image f3"></div>
+          <h3>四国の駅弁ランキング</h3>
+          <p>観光のおともにぴったりな駅弁をランキング形式でチェック。</p>
+          <a href="#" class="text-link">特集の詳細へ</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>〖 広 告 〗</p>
+    <p>info@example.com</p>
+    <small>© 2026 Shikoku Gourmet Guide</small>
+  </footer>
+
+  <script>
+    const btn = document.querySelector('.menu-button');
+    const nav = document.querySelector('.nav');
+    btn.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
